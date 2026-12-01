@@ -23,3 +23,14 @@ body{overflow-x:hidden;overflow-y:auto}
 .all-projects{display:block;width:max-content;max-width:100%;margin:20px auto 0;padding:11px 16px;border:1px solid rgba(197,177,255,.2);border-radius:12px;color:#e7e2f5;font-size:12px;text-decoration:none;transition:background .2s,border-color .2s}
 .all-projects:hover,.all-projects:focus-visible{border-color:rgba(169,119,255,.65);background:rgba(139,91,255,.12);outline:none}
 @media(max-width:560px){.profile-card{padding:28px 18px 23px}.project-grid{grid-template-columns:1fr}.project-card{min-height:0}.projects{margin-top:30px;padding-top:24px}}
+
+/* Ensure the full profile and every featured project can be reached by scrolling */
+html{min-height:100%;overflow-x:hidden;overflow-y:auto}
+body{min-height:100%;height:auto;overflow-x:hidden!important;overflow-y:auto!important}
+.site-shell{display:grid;place-items:start center;min-height:100vh;height:auto;padding:32px 20px 56px}
+.profile-card{margin:0 auto}
+.projects{scroll-margin-top:24px}
+@media(max-width:560px){
+  .site-shell{padding:24px 14px 48px}
+  .profile-card{width:100%;margin:0 auto}
+}
