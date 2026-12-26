@@ -3,6 +3,8 @@
   const clock=document.getElementById('clock');
   const canvas=document.getElementById('particles');
   const context=canvas.getContext('2d');
+  const pointerGlow=document.getElementById('pointer-glow');
+  window.addEventListener('pointermove',event=>{if(pointerGlow){pointerGlow.style.left=event.clientX+'px';pointerGlow.style.top=event.clientY+'px'}},{passive:true});
   let particles=[],frame=0;
   enterButton.addEventListener('click',()=>{document.body.classList.add('entered');enterButton.setAttribute('aria-hidden','true')});
   const updateClock=()=>{clock.textContent=new Intl.DateTimeFormat(undefined,{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(new Date())};
