@@ -34,3 +34,10 @@ body{min-height:100%;height:auto;overflow-x:hidden!important;overflow-y:auto!imp
   .site-shell{padding:24px 14px 48px}
   .profile-card{width:100%;margin:0 auto}
 }
+
+
+/* Guns.lol-inspired polish: soft cursor glow and sharper profile-card accents */
+#pointer-glow{position:fixed;z-index:0;left:0;top:0;width:260px;height:260px;border-radius:50%;pointer-events:none;opacity:0;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(151,104,255,.13),rgba(82,145,255,.055) 42%,transparent 72%);filter:blur(8px);transition:opacity .25s ease}
+@media(hover:hover) and (pointer:fine){body:hover #pointer-glow{opacity:1}}
+.profile-card{border-color:rgba(198,173,255,.28);box-shadow:0 25px 90px rgba(0,0,0,.42),0 0 75px rgba(132,75,255,.16),inset 0 1px rgba(255,255,255,.08)}
+.avatar{overflow:hidden;box-shadow:0 0 0 5px rgba(169,119,255,.07),0 0 38px rgba(134,81,255,.38),inset 0 0 22px rgba(255,255,255,.1)}
